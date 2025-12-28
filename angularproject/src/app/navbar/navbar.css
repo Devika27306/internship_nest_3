@@ -1,0 +1,29 @@
+
+.navbar {
+  background-color: var(--bg-white) !important;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.4s ease;
+}
+
+.navbar .nav-link {
+  color: var(--text-dark) !important;
+  font-weight: 500;
+  position: relative;
+}
+
+
+.navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: var(--primary);
+  transition: width 0.3s ease;
+}
+
+.navbar .nav-link:hover::after,
+.navbar .nav-link.active::after {
+  width: 100%;
+}

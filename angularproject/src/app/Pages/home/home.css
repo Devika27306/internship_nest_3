@@ -1,0 +1,39 @@
+.home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(120deg, #eef2ff, #ffffff);
+}
+
+.home-content {
+  max-width: 600px;
+  animation: fadeUp 1s ease;
+}
+
+.home-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.home-content span {
+  color: var(--primary);
+}
+
+.home-content p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.home-btn {
+  padding: 12px 28px;
+  background: var(--primary);
+  color: white;
+  border-radius: 30px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.home-btn:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+}
